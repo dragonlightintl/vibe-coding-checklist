@@ -30,6 +30,19 @@ If you have been holding the quality line by feel, this is that instinct written
 
 Print the checklist and run one project through it end to end. Everything here is complete, nothing is gated, and the license asks for attribution and nothing else. Adapt it to your team's standards; read the methodology when a step pushes back and you want the evidence for why it is there. This document runs under its own Step 7: corrections become rules, and rules become the next version.
 
+## Contributing
+
+The loop that revises this document starts here. Four categories are in scope:
+
+- Source corrections - citation errors, wrong dates, misspelled journal names.
+- New evidence - peer-reviewed research supporting or challenging an existing step.
+- Translations - new languages, new audiences.
+- Typos and formatting - broken links, rendering issues, PDF problems.
+
+Three things do not merge. Adding or removing steps: the methodology is authored, not crowdsourced. Rewriting the grounding sections: voice and editorial judgment stay with the author. Vendor-specific examples or tool recommendations: the brand-agnostic stance is a position, not a gap.
+
+Open an issue or a PR. Corrections that arrive with sources move fastest.
+
 ## Author
 
 Korrigon / Dragonlight International
